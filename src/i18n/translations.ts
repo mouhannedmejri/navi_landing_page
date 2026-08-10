@@ -276,9 +276,9 @@ export const fr: typeof en = {
     cta: "Télécharger l’app",
   },
   hero: {
-    badge: "Toujours à l’écoute de « Hey Navi »",
+    badge: "",
     titleA: "Le web,",
-    titleB: "réécrit",
+    titleB: "récrit",
     titleC: " autour de vous.",
     lede:
       "Navi est un compagnon d’IA générative qui reconstruit n’importe quel site en direct — autour de votre vue, de vos mains, de votre attention, de votre environnement. Aucun menu de réglages. Il suffit de demander.",
