@@ -27,7 +27,7 @@ export function SiteHeader() {
         }}
       >
         <a href="#top" className="flex items-center gap-2.5">
-          <NaviOrb size={34} animated={false} listening={false} aria-label="Navi" />
+          <NaviOrb size={34} animated={false} listening={false} />
           <span className="text-gradient font-display text-xl font-semibold">Navi</span>
         </a>
 
