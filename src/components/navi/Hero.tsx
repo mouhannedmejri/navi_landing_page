@@ -150,7 +150,7 @@ export function Hero() {
         <div className="float-slow gradient-ring relative rounded-[2.75rem] bg-glass p-3 shadow-[var(--shadow-lift)] backdrop-blur-2xl">
           <div
             className="relative flex flex-col overflow-hidden rounded-[2.25rem] px-5 pb-5 pt-5"
-            style={{ background: "var(--gradient-soft)" }}
+            style={{ background: "var(--gradient-phone)" }}
           >
             {/* app header */}
             <div className="flex items-center gap-3">

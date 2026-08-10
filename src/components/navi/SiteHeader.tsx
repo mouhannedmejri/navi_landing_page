@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { ChevronRight } from "lucide-react";
-import naviLogo from "@/assets/navi-logo.png.asset.json";
 import { useT } from "@/i18n";
 import { LanguageToggle } from "./LanguageToggle";
+import { NaviOrb } from "./NaviOrb";
 
 export function SiteHeader() {
   const t = useT();
@@ -27,7 +27,7 @@ export function SiteHeader() {
         }}
       >
         <a href="#top" className="flex items-center gap-2.5">
-          <img src={naviLogo.url} alt="Navi logo" className="h-8 w-8 rounded-xl object-cover" />
+          <NaviOrb size={34} animated={false} listening={false} aria-label="Navi" />
           <span className="text-gradient font-display text-xl font-semibold">Navi</span>
         </a>
 
