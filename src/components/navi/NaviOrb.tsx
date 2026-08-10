@@ -56,8 +56,13 @@ export function NaviOrb({
           />
         ))}
       <div
-        className="absolute rounded-full opacity-70 blur-2xl"
-        style={{ width: size * 0.9, height: size * 0.9, background: "var(--gradient-orb)" }}
+        className="absolute rounded-full opacity-70"
+        style={{
+          width: size * 0.9,
+          height: size * 0.9,
+          background: "var(--gradient-orb)",
+          filter: `blur(${Math.max(4, size * 0.12)}px)`,
+        }}
       />
       <div
         className={`relative rounded-full ${animated ? "breathe transition-transform duration-300 ease-out" : ""}`}
@@ -66,8 +71,7 @@ export function NaviOrb({
           height: size * 0.82,
           background: "var(--gradient-orb)",
           backgroundPosition: animated ? `${50 + tilt.x * 22}% ${50 + tilt.y * 22}%` : "50% 50%",
-          boxShadow:
-            "inset -14px -20px 46px oklch(1 0 0 / 0.55), inset 16px 22px 50px oklch(0.45 0.22 262 / 0.55), var(--shadow-glow)",
+          boxShadow: `inset ${-size * 0.08}px ${-size * 0.11}px ${size * 0.26}px oklch(1 0 0 / 0.55), inset ${size * 0.09}px ${size * 0.125}px ${size * 0.28}px oklch(0.45 0.22 262 / 0.55), var(--shadow-glow)`,
           transform: animated
             ? `translate3d(${tilt.x * 12}px, ${tilt.y * 12}px, 0)`
             : undefined,
