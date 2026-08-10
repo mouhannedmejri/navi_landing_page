@@ -40,13 +40,15 @@ export function Hero() {
   return (
     <section className="relative mx-auto grid max-w-6xl items-center gap-16 px-6 pb-28 pt-8 lg:grid-cols-[1.05fr_0.95fr]">
       <div>
-        <span className="gradient-ring inline-flex items-center gap-2 rounded-full bg-glass px-3.5 py-1.5 text-xs font-medium text-secondary backdrop-blur">
-          <span className="relative flex h-1.5 w-1.5">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
-            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-primary" />
+        {h.badge && (
+          <span className="gradient-ring inline-flex items-center gap-2 rounded-full bg-glass px-3.5 py-1.5 text-xs font-medium text-secondary backdrop-blur">
+            <span className="relative flex h-1.5 w-1.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-primary" />
+            </span>
+            {h.badge}
           </span>
-          {h.badge}
-        </span>
+        )}
 
         <h1 className="mt-6 text-[clamp(2.75rem,6vw,4.5rem)] font-semibold leading-[0.98]">
           {h.titleA}
