@@ -3,20 +3,25 @@ import { useEffect, useRef, useState } from "react";
 /**
  * The Navi orb: a living sphere that tilts toward the pointer, breathes, and
  * pulses concentric rings while "listening".
+ *
+ * Pass `animated={false}` for a completely static bubble (used as the logo).
  */
 export function NaviOrb({
   size = 176,
   listening = true,
+  animated = true,
   className = "",
 }: {
   size?: number;
   listening?: boolean;
+  animated?: boolean;
   className?: string;
 }) {
   const wrap = useRef<HTMLDivElement>(null);
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
+    if (!animated) return;
     const onMove = (e: PointerEvent) => {
       const el = wrap.current;
       if (!el) return;
@@ -27,7 +32,9 @@ export function NaviOrb({
     };
     window.addEventListener("pointermove", onMove);
     return () => window.removeEventListener("pointermove", onMove);
-  }, []);
+  }, [animated]);
+
+  const rings = animated && listening;
 
   return (
     <div
@@ -35,7 +42,7 @@ export function NaviOrb({
       className={`relative grid place-items-center ${className}`}
       style={{ width: size, height: size }}
     >
-      {listening &&
+      {rings &&
         [0, 1, 2].map((i) => (
           <span
             key={i}
@@ -53,15 +60,17 @@ export function NaviOrb({
         style={{ width: size * 0.9, height: size * 0.9, background: "var(--gradient-orb)" }}
       />
       <div
-        className="breathe relative rounded-full transition-transform duration-300 ease-out"
+        className={`relative rounded-full ${animated ? "breathe transition-transform duration-300 ease-out" : ""}`}
         style={{
           width: size * 0.82,
           height: size * 0.82,
           background: "var(--gradient-orb)",
-          backgroundPosition: `${50 + tilt.x * 22}% ${50 + tilt.y * 22}%`,
+          backgroundPosition: animated ? `${50 + tilt.x * 22}% ${50 + tilt.y * 22}%` : "50% 50%",
           boxShadow:
             "inset -14px -20px 46px oklch(1 0 0 / 0.55), inset 16px 22px 50px oklch(0.45 0.22 262 / 0.55), var(--shadow-glow)",
-          transform: `translate3d(${tilt.x * 12}px, ${tilt.y * 12}px, 0)`,
+          transform: animated
+            ? `translate3d(${tilt.x * 12}px, ${tilt.y * 12}px, 0)`
+            : undefined,
         }}
       >
         <span
