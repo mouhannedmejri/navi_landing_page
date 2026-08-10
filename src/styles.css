@@ -96,6 +96,15 @@
   --gradient-soft: linear-gradient(160deg, #e8f0fe 0%, #f3e8fe 50%, #fce8f5 100%);
   --gradient-orb: radial-gradient(circle at 30% 28%, #ffffff 0%, #cc94e7 22%, #702ded 55%, #1877f2 100%);
   --gradient-sky: linear-gradient(135deg, #73b2e9 0%, #1877f2 100%);
+  /* App screen backdrop, matched to the Navi mobile app home screen */
+  --gradient-phone: linear-gradient(
+    168deg,
+    #c9b4f2 0%,
+    #d5c3f3 22%,
+    #e3d4f4 48%,
+    #ecdcf0 72%,
+    #f4dceb 100%
+  );
   --gradient-aurora: conic-gradient(
     from 180deg at 50% 50%,
     #1877f2 0deg,
