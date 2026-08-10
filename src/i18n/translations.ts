@@ -14,7 +14,7 @@ export const en = {
     cta: "Get the app",
   },
   hero: {
-    badge: "Always listening for “Hey Navi”",
+    badge: "",
     titleA: "The web,",
     titleB: "rewritten",
     titleC: " around you.",
