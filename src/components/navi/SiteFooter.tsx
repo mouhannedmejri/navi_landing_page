@@ -14,21 +14,21 @@ import { LanguageToggle } from "./LanguageToggle";
  * ------------------------------------------------------------------ */
 const RESEARCH_PAPERS = [
   {
-    title: "Paper title one",
-    authors: "Author names",
-    venue: "Venue · 2026",
-    url: "#",
+    title: "Assessment of Smartphone-Based Spiral Tracing in Multiple Sclerosis",
+    authors: "Bernardis et al.",
+    venue: "Frontiers Med. Technol. · 2021",
+    url: "https://doi.org/10.3389/fmedt.2021.733568",
   },
   {
-    title: "Paper title two",
-    authors: "Author names",
-    venue: "Venue · 2026",
-    url: "#",
+    title: "Smartphone-Based Monitoring of Parkinson Disease",
+    authors: "Kabelac et al.",
+    venue: "JMIR mHealth · 2020",
+    url: "https://doi.org/10.2196/21543",
   },
   {
-    title: "Paper title three",
-    authors: "Author names",
-    venue: "Venue · 2026",
+    title: "Symbol Search Deficit Predicts Future Reading Difficulties From Age 3",
+    authors: "Bellocchi et al.",
+    venue: "Developmental Science · 2026",
     url: "#",
   },
 ];

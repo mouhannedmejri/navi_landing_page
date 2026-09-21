@@ -253,8 +253,8 @@ export const en = {
     readPaper: "Read paper",
     contactTitle: "Contact",
     contacts: [
-      { label: "General", value: "hello@navi.app", href: "mailto:hello@navi.app" },
-      { label: "Research", value: "research@navi.app", href: "mailto:research@navi.app" },
+      { label: "General", value: "talantunisiainnovationfactory@gmail.com", href: "mailto:talantunisiainnovationfactory@gmail.com" },
+      { label: "Research", value: "imen.ayari@talan.com", href: "mailto:imen.ayari@talan.com" },
     ],
     aiNote: "This project uses AI.",
     creditA: "This project was initiated and guided by",
@@ -514,8 +514,8 @@ export const fr: typeof en = {
     readPaper: "Lire l’article",
     contactTitle: "Contact",
     contacts: [
-      { label: "Général", value: "hello@navi.app", href: "mailto:hello@navi.app" },
-      { label: "Recherche", value: "research@navi.app", href: "mailto:research@navi.app" },
+      { label: "Général", value: "talantunisiainnovationfactory@gmail.com", href: "mailto:talantunisiainnovationfactory@gmail.com" },
+      { label: "Recherche", value: "imen.ayari@talan.com", href: "mailto:imen.ayari@talan.com" },
     ],
     aiNote: "Ce projet utilise l’IA.",
     creditA: "Ce projet a été initié et encadré par",
